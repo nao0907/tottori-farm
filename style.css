@@ -1,0 +1,1005 @@
+/*
+Theme Name: とっとり農園
+*/
+
+/* フォントの設定 */
+body {
+    font-size: 16px;
+    font-family: 'Zen Maru Gothic', sans-serif;
+    color: #4B4A42;
+    background: #FFFBF1;
+}
+
+/* common */
+.front-common__title{
+    position: relative;
+    font-size: 32px;
+    font-weight: bold;
+    color: #82977A;
+    text-align: center;
+    margin-bottom: 50px;
+    padding-bottom: 18px;
+}
+    
+.front-common__title::after{
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 150px;
+    height: 3px;
+    border-radius: 12px;
+    background: #82977A;
+    content: "";
+}
+
+.front-common__btn a{
+    display: block;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 50px auto;
+    padding: 15px;
+    border: solid 3px #C98262;
+    border-radius: 50px;
+    width: 350px;
+}
+
+.front-common__btn i{
+    color: #C98262;
+    padding-left: 20px;
+}
+
+.br-sp{
+    display: none;
+}
+
+.sp-img{
+    display: none;
+}
+
+/* 固定ページ */
+.page-parts__header {
+    height: 250px;
+    position: relative;
+}
+
+.page-parts__header img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+.page-parts__header-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%) translateX(-50%);
+    color: #fff;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* header */
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    height: 100px;
+    margin: auto;
+}
+
+.logo img{
+    width: 260px;
+    height: auto;
+}
+
+.menu-pc{
+    display: flex;
+    align-items: center;
+}
+ 
+.menu-pc li{
+    margin: 0 30px;
+}
+ 
+.menu-pc a{
+    color: #82977A;
+    font-weight: bold;
+}
+
+.hamburger__btn{
+    display: none;
+}
+.menu-sp{
+    display: none;
+}
+.modal-sp{
+    display: none;
+}
+
+/* メインビジュアル */
+.front-fv{
+    position: relative;
+}
+.front-fv h2{
+    position: absolute;
+    bottom: 37%;
+    left: 8%;
+    color: #fff;
+    font-size: 38px;
+    font-weight: bold;
+}
+.front-fv img{
+    width: 100%;
+    height: 539px;
+    object-fit: cover;
+}
+
+/* 農園について */
+.front-about{
+    max-width: 1100px;
+    margin: 70px auto 50px;
+}
+ 
+.front-about__list{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+ 
+.front-about__item h3{   
+   font-size: 20px;
+   font-weight: bold;
+}
+ 
+.front-about__item img{
+   width: 383px;
+}
+ 
+.front-about__item p{
+    margin-top: 30px;
+}
+.front-about__item:first-child{
+    margin-right: 30px;
+}
+.front-about__item:last-child{
+    margin-left: 35px;
+}
+
+/* 農園について 詳細ページ */
+.about{
+    max-width: 1100px;
+    margin: 70px auto 80px;
+}
+
+.about h2{
+    font-size: 24px;
+    font-weight: bold;
+    color: #82977A;
+    padding-bottom: 30px;
+}
+
+.about-1{
+    margin-bottom: 90px;
+}
+
+.about-1 div{
+    display: flex;
+    justify-content: space-between;
+}
+
+.about-1 p{
+    max-width: 672px;
+}
+
+.about-1 img{
+    width: 168px;
+}
+
+.about-2{
+    margin-bottom: 90px;
+}
+
+.about-3 img{
+    max-width: 544px;
+}
+
+/* こだわり */
+.front-care{
+    padding: 100px 0;
+}
+
+.front-care span{
+    font-size: 40px;
+}
+
+.front-care__list{
+    max-width: 1100px;
+    margin: auto;
+}
+
+.front-care__list img{
+    width: 100%;
+    height: auto;
+}
+
+.front-care__item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 90px;
+    margin: 80px auto 75px;
+}
+
+.care-textbox h3{
+    font-size: 24px;
+    font-weight: bold;
+    color: #C98262;
+}
+
+.care-textbox span{
+    font-size: 50px;
+    color: #82977A;
+}
+
+.care-sub-title{
+    font-weight: bold;
+    padding: 12px 0 10px;
+}
+
+.care-text{
+    margin-left: 75px;
+}
+
+/* こだわり 詳細ページ */
+.care{
+    max-width: 1100px;
+    margin: 70px auto 110px;
+}
+
+.care h2{
+    font-size: 24px;
+    font-weight: bold;
+    color: #C98262;
+    padding-bottom: 30px;
+}
+.care span{
+    font-size: 50px;
+    color: #82977A;
+}
+
+.care-contents{
+    margin: 60px auto 90px;
+}
+
+.care-contents h3{
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+.care-contents-text{
+    max-width: 950px;
+    margin: auto;
+    padding-bottom: 50px;
+}
+
+.care-img{
+    max-width: 625px;
+    margin: auto;
+}
+.care-img:last-child{
+    margin-bottom: 120px;
+}
+
+.care-guide{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.care-btn a{
+    display: block;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 30px auto;
+    padding: 15px;
+    border: solid 3px #C98262;
+    border-radius: 50px;
+    width: 350px;
+}
+
+.care-btn i{
+    color: #C98262;
+    padding-left: 20px;
+}
+
+/* 商品紹介 */
+.front-products{
+   padding-bottom: 100px;
+}
+ 
+.front-products__inner{
+   max-width: 1100px;
+   margin: auto;
+}
+
+.front-products__container{
+    display: flex;
+    gap: 70px;
+    margin: 70px auto 75px;
+}
+
+.front-products__item{
+   width: 33.333%;
+}
+
+.front-products__item img{
+   width: 100%;
+   height: auto;
+   border: 2px solid #82977A;
+   border-radius: 20px;
+}
+
+.front-products__item h3{
+   margin: 15px 0 10px 10px;
+   font-size: 24px;
+   font-weight: bold;
+}
+
+.front-products__item p{
+    margin-left: 10px;
+}
+
+/* 商品一覧 */
+.products__inner{
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 0 0;
+}
+
+.products-category {
+    margin: 50px auto;
+}
+
+.products-category__title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #82977A;
+    font-size: 24px;
+    font-weight: bold;
+}
+.products-category__title img{
+    width: 30px;
+}
+
+.products__container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px 70px;
+    margin: 30px auto 100px;
+}
+
+.products__item{
+    width: calc((100% - 140px) / 3);
+}
+
+.products__item img{
+    width: 100%;
+    height: auto;
+    border: 2px solid #82977A;
+    border-radius: 20px;
+}
+
+.products__item h3{
+    margin: 10px 0 8px 10px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.products__item p{
+    margin-left: 10px;
+}
+
+.products-price{
+    font-weight: 500;
+    padding: 5px 0 18px 0;
+}
+
+.item-btn a{
+    color: #fff;
+    background-color: #C98262;
+    border-radius: 50px;
+    padding: 8px 35px 8px 30px;
+    margin-left: 10px;
+    font-weight: 500;
+}
+
+.item-btn i{
+    padding-left: 15px;
+}
+
+/* 商品詳細 */
+.item-detail{
+    max-width: 1100px;
+    margin: 60px auto 80px;
+    text-align: center;
+}
+
+.item-detail_inner img{
+    max-width: 500px;
+    border: 2px solid #82977A;
+    border-radius: 30px;
+}
+
+.item-detail_inner h2{
+    font-size: 24px;
+    font-weight: bold;
+    padding: 20px 0 10px;
+}
+
+.item-price{
+    font-weight: bold;
+    padding: 15px 0 20px;
+}
+
+.item-contents{
+    display: inline-block;
+    text-align: left;
+    color: #82977A;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px 50px;
+}
+
+.cart-btn a{
+    display: block;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 40px auto;
+    padding: 15px;
+    color: #fff;
+    background-color: #C98262;
+    border-radius: 50px;
+    width: 300px;
+}
+
+.cart-btn i{
+    font-size: 16px;
+    padding-left: 15px;
+}
+
+/* お問い合わせ */
+.front-contact{
+    padding-bottom: 90px;
+}
+
+.front-contact__inner{
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.front-contact p{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+    
+/* ContactForm7 */   
+.ContactForm7-contact {
+    margin: 60px auto;
+    max-width: 850px;
+}
+.ContactForm7-contact__title {
+    text-align: center;
+    color: #82977A;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 60px;
+}
+.ContactForm7-contact__label {
+    font-weight: bold;
+    font-size: 20px;
+    color: #4B4A42;
+}
+.ContactForm7-contact__label span {
+    font-weight: 400;
+    color: #fff;
+    background-color: #C98262;
+    padding: 0 10px;
+    margin: 0 5px;
+    font-size: 14px;
+}
+.ContactForm7-contact input, .ContactForm7-contact textarea {
+    width: 100%;
+    border: solid 2px #82977A;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px auto 30px;
+}
+.ContactForm7-contact textarea {
+    height: 45vh;
+}
+.ContactForm7-contact__submit {
+    text-align: center;
+    max-width: 380px;
+    margin: 0 auto;
+}
+.ContactForm7-contact input[type="submit"] {
+    color: #fff;
+    background-color: #C98262;
+    border: none;
+    border-radius: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Zen Maru Gothic', sans-serif;
+}
+
+/* 送信時のメッセージ エラー文 / 送信完了文 */
+.wpcf7-not-valid-tip{
+    display: block;
+    margin-bottom: 20px;
+    color: #f00;
+}
+.wpcf7-response-output{
+    margin: 60px auto;
+    max-width: 850px;
+}
+.screen-reader-response{
+    display: none;
+}
+
+/* footer */
+.footer{
+    background: #82977A;
+    padding: 40px 0 30px;
+}
+
+.footer-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1100px;
+    height: 100px;
+    margin: 0 auto 80px;
+}
+
+.footer-logo img{
+    width: 273px;
+}
+
+.footer-menu-list{
+    display: flex;
+    align-items: center;
+}
+ 
+.footer-menu-list li{
+    margin: 0 30px;
+}
+ 
+.footer-menu-list a{
+    color: #fff;
+    font-weight: bold;
+}
+
+.copyright{
+    font-size: 14px;
+    color: #FFF;
+    text-align: center;
+}
+
+
+/* mobile */
+@media screen and (max-width: 767px) {
+    body {
+        font-size: 12px;
+    }
+
+    /* common */
+    .front-common__title{
+        font-size: 24px;
+        margin-bottom: 40px;
+        padding-bottom: 16px;
+    }
+        
+    .front-common__title::after{
+        width: 110px;
+    }
+
+    .front-common__btn a{
+        font-size: 14px;
+        margin: 40px auto;
+        width: 240px;
+    }
+
+    .front-common__btn i{
+        padding-left: 12px;
+    }
+
+    .br-sp{
+        display: block;
+    }
+
+    .pc-img{
+        display: none;
+    }
+    .sp-img{
+        display: block;
+    }
+
+    /* 固定ページ */
+    .page-parts__header {
+        height: 200px;
+    }
+
+    .page-parts__header-title {
+        font-size: 24px;
+    }
+
+    /* header */
+    .header{
+        height: 75px;
+        margin: 0 15px;
+    }
+
+    .logo img{
+        width: 200px;
+        height: auto;
+    }
+
+    .menu-pc{
+        display: none;
+    }
+    .hamburger__btn{
+        display: block;
+    }
+    .hamburger__btn i{
+        color: #82977A;
+    }
+
+    .add-menu-sp{
+        position: fixed;
+        top: 0;
+        right: 0;
+        background-color: #82977A;
+        display: block;
+        width: 70%;
+        height: 100vh;
+        padding: 20px 0;
+        z-index: 2;
+    }
+    
+    .add-menu-sp li{
+        font-size: 16px;
+        font-weight: bold;
+        margin: 50px auto;
+        text-align: center;
+    }
+    .add-menu-sp li:first-child{
+        margin-top: 90px;
+    }
+
+    .add-menu-sp a{
+        color: #fff;
+    }
+    
+    .add-modal-sp{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        display: block;
+        background-color: #FFFBF1aa;
+        z-index: 1;
+    }
+
+    /* メインビジュアル */
+    .front-fv img{
+        height: 377px;
+    }
+
+    .front-fv h2{
+        bottom: 65px;
+        left: 5%;
+        font-size: 30px;
+        line-height: 1.8;   
+    }
+
+    /* 農園について */
+    .front-about{
+        margin: 50px 15px;
+    }
+    .front-about__list{
+        display: block;
+    }
+
+    .front-about__item img{
+        width: 100%;
+    }
+    .front-about__item h3{
+        font-size: 16px;
+    }
+    .front-about__item p{
+        margin-top: 25px;
+    }
+
+    .front-about__item:first-child,
+    .front-about__item:last-child{
+        margin: 0;
+    }
+
+    .front-about__item:last-child{
+        margin-top: 30px;
+    }
+
+    /* 農園について 詳細ページ */
+    .about{
+        margin: 30px auto 50px;
+        padding: 0 15px;
+    }
+
+    .about h2{
+        font-size: 18px;
+        padding-bottom: 15px;
+    }
+
+    .about-1{
+        margin-bottom: 35px;
+    }
+
+    .about-1 div{
+        flex-direction: column;
+    }
+
+    .about-1 img{
+        width: 100px;
+        margin: 30px auto 0;
+    }
+
+    .about-2{
+        margin-bottom: 50px;
+    }
+
+    /* こだわり */
+    .front-care{
+        padding: 60px 15px 70px;
+    }
+
+    .front-care span{
+        font-size: 28px;
+    }
+
+    .front-care__item{
+        flex-direction: column;
+        margin: 60px auto
+    }
+    .front-care__item:first-child{
+        margin-top: 40px;
+    }
+
+    .care-textbox span{
+        font-size: 40px;
+    }
+
+    .care-textbox h3{
+        font-size: 18px;
+    }
+
+    .care-textbox img{
+        margin: 15px auto;
+    }
+
+    .care-text{
+        margin-left: 0;
+    }
+
+    .care-sub-title{
+        padding: 10px 0;
+    }
+
+    /* こだわり 詳細ページ */
+    .care{
+        margin: 30px 15px 90px;
+    }
+
+    .care h2{
+        font-size: 18px;
+        padding-bottom: 20px;
+    }
+    .care span{
+        font-size: 40px;
+    }
+
+    .care-contents{
+        margin: 40px auto;
+    }
+
+    .care-contents h3{
+        padding-bottom: 15px;
+    }
+
+    .care-contents-text{
+        padding-bottom: 25px;
+    }
+
+    .care-img:last-child{
+        margin-bottom: 70px;
+    }
+
+    .care-guide{
+        font-size: 18px;
+        font-weight: bold;
+        text-align: center;
+    }
+
+    .care-btn a{
+        font-size: 14px;
+        margin: 25px auto;
+        width: 280px;
+    }
+
+    /* 商品紹介 */
+    .front-products{
+        padding-bottom: 80px;
+    }
+
+    .front-products__inner{
+        margin: 0 15px;
+    }
+
+    .front-products__container{
+        flex-direction: column;
+        margin: 50px auto;
+        gap: 70px;
+        text-align: center
+    }
+
+    .front-products__item{
+        width: 100%;
+        margin: 0;
+    }
+
+    .front-products__item img{
+        width: 100%;
+    }
+
+    .front-products__item h3{
+        margin: 15px 0 10px;
+        font-size: 18px;
+    }
+
+    .front-products__item p{
+        margin-left: 20px;
+    }
+
+    /* 商品一覧 */
+    .products__inner{
+        padding: 30px 15px;
+    }
+
+    .products-category {
+        margin: 40px auto 80px;
+    }
+
+    .products-category__title {
+        font-size: 18px;
+    }
+    .products-category__title img{
+        width: 25px;
+    }
+
+    .products__container{
+        flex-direction: column;
+        gap: 70px;
+        margin: 25px auto;
+    }
+
+    .products__item{
+        width: 100%;
+        text-align: center;
+    }
+
+    .products__item h3{
+        margin: 10px 0 5px 10px;
+        font-size: 18px;
+    }
+
+    .products-price{
+        padding: 5px 0 20px 0;
+    }
+
+    /* 商品詳細 */
+    .item-detail{
+        margin: 40px 15px 60px;
+    }
+
+    .item-detail_inner h2{
+        font-size: 18px;
+        padding: 15px 0 10px;
+    }
+
+    .item-price{
+        padding: 10px 0 20px;
+    }
+
+    .cart-btn a{
+        font-size: 16px;
+        width: 280px;
+    }
+
+    /* お問い合わせ */
+    .front-contact{
+        padding-bottom: 60px;
+    }
+
+    .front-contact__inner p{
+        font-size: 16px;
+    }
+
+    /* ContactForm7  */
+    .ContactForm7-contact {
+        margin: 35px 15px 10px;
+    }
+    .ContactForm7-contact__title {
+        font-size: 18px;
+        margin-bottom: 40px;
+    }
+    .ContactForm7-contact__label {
+        font-size: 14px;
+    }
+    .ContactForm7-contact__label span {
+        font-size: 12px;
+    }
+    .ContactForm7-contact input, .ContactForm7-contact textarea {
+        margin: 10px auto 25px;
+    }
+    .ContactForm7-contact textarea {
+        height: 30vh;
+    }
+    .ContactForm7-contact__submit {
+        max-width: 280px;
+    }
+    .ContactForm7-contact input[type="submit"] {
+        font-size: 18px;
+    }
+
+    /* footer */
+    .footer{
+        padding: 30px 15px 30px;
+    }
+
+    .footer-menu{
+        display: block;
+        margin-bottom: 170px;
+    }
+
+    .footer-logo img{
+        width: 244px;
+        height: 65px;
+        margin-bottom: 30px;
+    }
+
+    .footer-menu-list{
+        flex-direction: column;
+        align-items: start;
+    }
+    
+    .footer-menu-list li{
+        margin: 8px 0;
+    }
+
+    .copyright{
+        font-size: 10px;
+    }
+}
