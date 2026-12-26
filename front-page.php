@@ -111,8 +111,14 @@
             <div class="front-common__btn">
                 <a href="<?php echo home_url( '/contact/' ) ; ?>">お問い合わせフォーム<i class="fa-solid fa-play"></i></a>
             </div>
+        </div>
+    </section>
+    <section class="front-access">
+        <div class="front-access__inner">
+            <h2 class="front-common__title">アクセス</h2>
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25986.386924944796!2d134.1914121743164!3d35.49689990000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35558fea6605616f%3A0x956cb5f81809dd61!2z77yq77yh6bOl5Y-W44GE44Gq44Gw5pys5bqX5Za26L6y6YOoIOOBleOCk-ODleODrOODg-OCt-ODpeOBhOOBquOBsOebtOWjsuaJgA!5e0!3m2!1sja!2sjp!4v1798180352160!5m2!1sja!2sjp" 
-                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="contact-map"></iframe>
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" class="access-map"></iframe>
+            <p>〒680-0000　鳥取県鳥取市星空1丁目7</p>
         </div>
     </section>
 </main>
